@@ -10,6 +10,34 @@
         "panel": "new",
         "group": "1"
       }
+    },
+    {
+      "label": "Auto-start: shopify theme dev",
+      "detail": "Runs when the folder opens, only if .env contains KS_AUTOSTART=1.",
+      "type": "shell",
+      "command": "if grep -qs '^KS_AUTOSTART=1' .env; then npm run dev; else echo 'Auto-start is off: add KS_AUTOSTART=1 to .env to turn it on.'; fi",
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "group": "1"
+      }
+    },
+    {
+      "label": "Auto-start: open GitHub issues, theme editor and storefront",
+      "detail": "Runs when the folder opens, only if .env contains KS_AUTOSTART=1. Uses SHOPIFY_FLAG_STORE and SHOPIFY_FLAG_THEME_ID from .env.",
+      "type": "shell",
+      "command": "if grep -qs '^KS_AUTOSTART=1' .env; then store=$(sed -n 's/^SHOPIFY_FLAG_STORE=//p' .env); theme=$(sed -n 's/^SHOPIFY_FLAG_THEME_ID=//p' .env); repo=$(git remote get-url origin | sed -e 's/\\.git$//' -e 's|^git@github.com:|https://github.com/|'); open -a 'Google Chrome' \"$repo/issues\" \"https://$store/admin/themes/$theme/editor\" \"https://$store\"; fi",
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "presentation": {
+        "reveal": "silent",
+        "panel": "shared",
+        "close": true
+      }
     }
   ]
 }
