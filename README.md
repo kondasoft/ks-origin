@@ -16,20 +16,27 @@ Demo password: `ks`
 
 ## Download and install
 
-The easiest way to install KS Origin is to download the free, Shopify-ready package from
-[KondaSoft](https://www.kondasoft.com/collections/shopify-themes/products/ks-origin):
+The easiest way to install KS Origin is to download the free, Shopify-ready package from the
+[latest release](https://github.com/kondasoft/ks-origin/releases/latest):
 
-1. Add KS Origin to your cart and complete the free checkout.
-2. Download the theme `.zip` file from your order. Do not extract it.
-3. In your Shopify admin, go to **Online Store → Themes**.
-4. Choose **Import theme → Upload zip file**, then select the downloaded package.
-5. Open the theme editor to customize and preview the theme before publishing it.
+1. [Download `ks-origin.zip`](https://github.com/kondasoft/ks-origin/releases/latest/download/ks-origin.zip).
+   Do not extract it, and do not use the release's Source code archives: they are the repository,
+   not a Shopify-ready package.
+2. In your Shopify admin, go to **Online Store → Themes**.
+3. Choose **Add theme → Upload zip file**, then select the downloaded package.
+4. Open the theme editor to customize and preview the theme before publishing it.
 
 Developers who want the source code can clone this repository instead. Continue to
 [Local development](#local-development) for setup instructions.
 
 See the [changelog](CHANGELOG.md) and [releases](https://github.com/kondasoft/ks-origin/releases) for
 what changed in each version.
+
+## Premium themes
+
+KS Origin is KondaSoft's free theme. For stores that need more, our
+[premium Shopify themes](https://www.kondasoft.com/collections/shopify-themes) are each designed for
+a specific kind of store, with updates, support, and an option to have us set up your store.
 
 ## Highlights
 
