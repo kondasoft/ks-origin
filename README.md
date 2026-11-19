@@ -10,6 +10,7 @@ Liquid, CSS, and JavaScript so it remains easy to understand, extend, and mainta
 work is done by a developer or with an AI coding agent.
 
 [View the live demo](https://ks-origin-demo.kondasoft.com) ·
+[Read the documentation](https://docs.kondasoft.com/ks-origin/) ·
 [View the theme page](https://www.kondasoft.com/collections/shopify-themes/products/ks-origin)
 
 Demo password: `ks`
@@ -31,6 +32,12 @@ Developers who want the source code can clone this repository instead. Continue 
 
 See the [changelog](CHANGELOG.md) and [releases](https://github.com/kondasoft/ks-origin/releases) for
 what changed in each version.
+
+## Documentation
+
+The [KS Origin documentation](https://docs.kondasoft.com/ks-origin/) has step-by-step guides for
+store owners: installing and updating the theme, theme settings, building pages with sections and
+blocks, the header and footer, page templates, dynamic content, and each storefront feature.
 
 ## Premium themes
 
