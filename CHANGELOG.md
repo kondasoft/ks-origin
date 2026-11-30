@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Fixed
+
+- Uploaded SVG icons shown in the text color keep only their drawing markup; shapes with no color of their own now take the text color too, and masks keep their colors.
+
 ## [1.1.0] - 2026-10-21
 
 The issues in this release are listed in the

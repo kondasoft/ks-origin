@@ -50,6 +50,34 @@ loadSectionScripts();
 /*
   Inline SVG images
 */
+
+// Drawing markup an inlined SVG may keep. Anything else, such as scripts, styles, links, `<use>`,
+// `<image>`, and `<foreignObject>`, is removed with its contents.
+const INLINE_SVG_ELEMENTS = new Set([
+  "svg", "g", "defs", "title", "desc", "path", "circle", "ellipse", "rect", "line", "polyline", "polygon",
+  "clipPath", "mask", "linearGradient", "radialGradient", "stop",
+]);
+
+// Keeps only drawing markup: inline SVG runs event attributes (`onload`, `onerror`) and links, unlike `<img>`.
+function cleanInlineSvg(svg) {
+  [svg, ...svg.querySelectorAll("*")].forEach((element) => {
+    if (!element.isConnected && element !== svg) return;
+
+    if (!INLINE_SVG_ELEMENTS.has(element.localName)) {
+      element.remove();
+      return;
+    }
+
+    Array.from(element.attributes).forEach(({ name }) => {
+      const lowerName = name.toLowerCase();
+
+      if (lowerName.startsWith("on") || lowerName === "href" || lowerName.endsWith(":href")) {
+        element.removeAttribute(name);
+      }
+    });
+  });
+}
+
 async function transformSvgImages() {
   const images = document.querySelectorAll("img[data-transform-svg-inline]");
 
@@ -80,6 +108,8 @@ async function transformSvgImages() {
           return;
         }
 
+        cleanInlineSvg(svg);
+
         const copiedAttributes = ["class", "height", "id", "style", "width"];
 
         copiedAttributes.forEach((attribute) => {
@@ -97,11 +127,15 @@ async function transformSvgImages() {
           svg.setAttribute("aria-hidden", "true");
         }
 
+        // Shapes with no fill of their own draw in black by default; draw them in the text color.
+        if (!svg.hasAttribute("fill")) svg.setAttribute("fill", "currentColor");
+
         ["fill", "stroke"].forEach((attribute) => {
           [svg, ...svg.querySelectorAll(`[${attribute}]`)].forEach((element) => {
             const color = (element.getAttribute(attribute) || "").trim().toLowerCase();
 
-            if (color && color !== "none") {
+            // A mask's colors set what shows through (white shows, black hides), so they stay as drawn.
+            if (color && color !== "none" && !element.closest("mask")) {
               element.setAttribute(attribute, "currentColor");
             }
           });
