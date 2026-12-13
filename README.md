@@ -11,18 +11,18 @@ work is done by a developer or with an AI coding agent.
 
 [View the live demo](https://ks-origin-demo.kondasoft.com) ·
 [Read the documentation](https://docs.kondasoft.com/ks-origin/) ·
-[View the theme page](https://www.kondasoft.com/collections/shopify-themes/products/ks-origin)
+[Download free on kondasoft.com](https://www.kondasoft.com/themes/shopify/ks-origin/)
 
 Demo password: `ks`
 
 ## Download and install
 
-The easiest way to install KS Origin is to download the free, Shopify-ready package from the
-[latest release](https://github.com/kondasoft/ks-origin/releases/latest):
+The easiest way to install KS Origin is to download the free, ready-to-upload Shopify package from
+[kondasoft.com](https://www.kondasoft.com/themes/shopify/ks-origin/):
 
-1. [Download `ks-origin.zip`](https://github.com/kondasoft/ks-origin/releases/latest/download/ks-origin.zip).
-   Do not extract it, and do not use the release's Source code archives: they are the repository,
-   not a Shopify-ready package.
+1. [Download KS Origin for Shopify](https://www.kondasoft.com/themes/shopify/ks-origin/) (free
+   KondaSoft account required). Leave the ZIP file intact, and do not use GitHub's Source code
+   archives: they contain the repository rather than a Shopify-ready package.
 2. In your Shopify admin, go to **Online Store → Themes**.
 3. Choose **Add theme → Upload zip file**, then select the downloaded package.
 4. Open the theme editor to customize and preview the theme before publishing it.
@@ -42,7 +42,7 @@ blocks, the header and footer, page templates, dynamic content, and each storefr
 ## Premium themes
 
 KS Origin is KondaSoft's free theme. For stores that need more, our
-[premium Shopify themes](https://www.kondasoft.com/collections/shopify-themes) are each designed for
+[premium Shopify themes](https://www.kondasoft.com/themes/shopify/) are each designed for
 a specific kind of store, with updates, support, and an option to have us set up your store.
 
 ## Highlights
@@ -185,7 +185,7 @@ Bug reports and focused contributions are welcome through
 [GitHub Issues](https://github.com/kondasoft/ks-origin/issues).
 
 For product and store-specific support, use the
-[KondaSoft contact form](https://www.kondasoft.com/pages/contact).
+[KondaSoft contact form](https://www.kondasoft.com/contact/).
 
 ## License
 
